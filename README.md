@@ -51,10 +51,4 @@ Designed to validate a hyperlocal multivendor workflow quickly using WordPress a
 
 ---
 
-## Known Limitations / Out of Scope for v1
 
-* **Exact Plugin & Config Dependencies:** Behavior depends on third-party multivendor, geolocation, and shipping plugin settings (document versions and hooks in `docs/`).
-* **Edge-Case Geocoding & Inventory Sync:** Address accuracy, GPS drift near the 2 km border, and real-time stock clashes across multiple stores need hardening before broad rollout.
-* **Payments & Payouts:** Confirm whether COD, gateway splits, or manual vendor settlement are enabled in your current build.
-
----
