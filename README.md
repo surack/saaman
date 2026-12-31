@@ -16,7 +16,7 @@ Once a customer creates an account and sets their location, the storefront filte
 
 ## Current Status
 
-**Project Status:** MVP / Prototype (adjust to match your repo: active, archived, or demo-only).  
+**Project Status:** MVP / Prototype 
 Built to validate hyperlocal discovery, vendor onboarding, radius-based store filtering, and direct store-to-customer order fulfilment on top of WordPress.
 
 ---
